@@ -1,6 +1,7 @@
 # Son-CLI Profile Config File
-The config file is a yaml file containing information to be used in Son Profile modules.
-Currently, there is no fixed parser for it, so any keyword can be added. This is done to encourage use of this file for configuration of testing environments.
+The config file is a yaml file containing information to be used in Son Profile modules.  
+Currently, there is no fixed parser for it, so any keyword can be added. This is done to encourage use of this file for configuration of testing environments.  
+The file can be found in son-cli/src/son/profile/config.yml
 
 ## General Information
 It contains general information regarding who wrote it, what version is it using and a description of the file.
