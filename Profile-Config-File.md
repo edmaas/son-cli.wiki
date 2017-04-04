@@ -9,6 +9,8 @@ It contains general information regarding who wrote it, what version is it using
 ## Target Platforms
 Contains a short description as a comment and afterwards descriptions of remote hosts to be used in running experiments.
 
+### Example Code
+
     target_platforms:
       host_name_1:
         address: "127.0.0.1"
@@ -21,6 +23,8 @@ Contains a short description as a comment and afterwards descriptions of remote 
         ssh_user: "ssh_user2"
         ssh_key_loc: "~/.ssh/id_rsa"
 
+### Keyword explanation
+
 * `target_platforms` is the keyword the list is identified by (this cannot be changed, otherwise the code wont work)  
 * `host_name_1` and host_name_2 are identifiers for the host and will be used as the name in code, logs and results  
 * `address` is the network address or hostname of the host described  
@@ -28,6 +32,8 @@ Contains a short description as a comment and afterwards descriptions of remote 
 * `ssh_port` is the port which used to connect via ssh. This argument is optional and defaults to 22
 * `ssh_user` is the user which is used to connect via ssh. This user has to exist on the remote host and be capable of passless sudo  
 * `ssh_key_loc` the location of the ssh key to be used int he ssh connection. It has to be registered on the remote host to allow login without password and it has to be for the user specified in `ssh_user`
+
+### Requirements
 
 Requirements for the remote host are:  
 1. Son-Emu has to be installed in the home of the user specified by `ssh_user` or a symlink named son-emu to the son-emu install is present
