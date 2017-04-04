@@ -31,11 +31,12 @@ Contains a short description as a comment and afterwards descriptions of remote 
 * `package_port` is the port used to upload and instantiate the package. This argument is optional and defaults to 5000  
 * `ssh_port` is the port which used to connect via ssh. This argument is optional and defaults to 22
 * `ssh_user` is the user which is used to connect via ssh. This user has to exist on the remote host and be capable of passless sudo  
-* `ssh_key_loc` the location of the ssh key to be used int he ssh connection. It has to be registered on the remote host to allow login without password and it has to be for the user specified in `ssh_user`
+* `ssh_key_loc` the location of the ssh key (on the local client) to be used in the ssh connection. It has to be registered on the remote host to allow login without password and it has to be for the user specified in `ssh_user`
 
 ### Requirements
 
 Requirements for the remote host are:  
 1. Son-Emu has to be installed in the home of the user specified by `ssh_user` or a symlink named son-emu to the son-emu install is present
 2. it has to allow a ssh connection by the user specified by `ssh_user` using the key specified by `ssh_key_loc` without requesting a password
+ * This implies that the ssh key is present on the local host under the specified path
 3. the user specified by `ssh_user` can use sudo without a password being requested
