@@ -4,7 +4,7 @@ Currently, there is no fixed parser for it, so any keyword can be added. This is
 The file can be found in `son-cli/src/son/profile/config.yml`
 
 ## General Information
-It contains general information regarding who wrote it, what version is it using and a description of the file.
+It contains general information like who wrote it, what version is it using and a description of the file.
 
 ## Target Platforms
 Contains a short description as a comment and afterwards descriptions of remote hosts to be used in running experiments.
@@ -26,7 +26,7 @@ Contains a short description as a comment and afterwards descriptions of remote 
 ### Keyword explanation
 
 * `target_platforms` is the keyword the list is identified by (this cannot be changed, otherwise the code wont work)  
-* `host_name_1` and host_name_2 are identifiers for the host and will be used as the name in code, logs and results  
+* `host_name_1` and `host_name_2` are identifiers for the host and will be used as the name in code, logs and results  
 * `address` is the network address or hostname of the host described  
 * `package_port` is the port used to upload and instantiate the package. This argument is optional and defaults to 5000  
 * `ssh_port` is the port which used to connect via ssh. This argument is optional and defaults to 22
