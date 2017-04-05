@@ -14,9 +14,6 @@ To use the emulator, the [[son profile config file|Profile-Config-File]] has to 
 Furthermore, the remote hosts and the local client have to be configured to meet the [[requirements|Profile-Config-File#requirements]].  
 Every remote host is only used for one package at a time. If all hosts are busy, starting another experiment will cause the program to wait until a host is idle.
 
-## Standalone execution
-To be implemented
-
 ## Usage in Code
 ### Initialization
 To initialize the emulator, it requires a dictionary containing the description of the remote hosts.  
@@ -42,3 +39,6 @@ The order in which the experiments are executed is not fixed.
 **Arguments:**
 * `experiments`: a dictionary mapping from run_id to package_path. For descriptions see above.
 * `runtime`: specifies the runtime for the services started in the experiments. Defaults to 10 seconds.
+
+## Result Collection
+Results of the experiments will be placed into the folder located at `son-cli/result/<run_id>`
