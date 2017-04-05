@@ -37,6 +37,6 @@ Contains a short description as a comment and afterwards descriptions of remote 
 
 Requirements for the remote host are:  
 1. Son-Emu has to be installed in the home of the user specified by `ssh_user` or a symlink named son-emu to the son-emu install is present
-2. it has to allow a ssh connection by the user specified by `ssh_user` using the key specified by `ssh_key_loc` without requesting a password
- * This implies that the ssh key is present on the local host under the specified path
+2. it has to allow a ssh connection by the user specified by `ssh_user` using the key specified by `ssh_key_loc` without requesting a password  
+  This implies that the ssh key is present on the local host under the specified path
 3. the user specified by `ssh_user` can use sudo without a password being requested
